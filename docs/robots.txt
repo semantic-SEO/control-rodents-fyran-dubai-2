@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/control-rodents-fyran-dubai-2/sitemap.xml
